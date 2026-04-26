@@ -25,6 +25,14 @@ An interactive web application that uses multiple AI algorithms to predict prime
 
 Visit: [https://lordlexasti.github.io/Guasti-grid/](https://lordlexasti.github.io/Guasti-grid/)
 
+## Teaching Lab (HTML)
+
+A standalone teaching page is available at `public/guasti-grid-lab.html`. It provides:
+- zoom + scale controls
+- cell selection with angular signature details
+- colour-contrast grid rendering
+- a small correlation panel with Guasti Transform harmonic modes
+
 ## Local Development
 
 ### Prerequisites
